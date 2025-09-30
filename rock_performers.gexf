@@ -1,0 +1,298 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-09-30">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="words" type="long" />
+    </attributes>
+    <nodes>
+      <node id="The_Beatles" label="The_Beatles">
+        <attvalues>
+          <attvalue for="0" value="37081" />
+        </attvalues>
+      </node>
+      <node id="The_Rolling_Stones" label="The_Rolling_Stones">
+        <attvalues>
+          <attvalue for="0" value="36522" />
+        </attvalues>
+      </node>
+      <node id="Bob_Dylan" label="Bob_Dylan">
+        <attvalues>
+          <attvalue for="0" value="40969" />
+        </attvalues>
+      </node>
+      <node id="Elvis_Presley" label="Elvis_Presley">
+        <attvalues>
+          <attvalue for="0" value="34374" />
+        </attvalues>
+      </node>
+      <node id="The_Who" label="The_Who">
+        <attvalues>
+          <attvalue for="0" value="30680" />
+        </attvalues>
+      </node>
+      <node id="Madonna" label="Madonna">
+        <attvalues>
+          <attvalue for="0" value="36080" />
+        </attvalues>
+      </node>
+      <node id="Prince_(musician)" label="Prince_(musician)">
+        <attvalues>
+          <attvalue for="0" value="36885" />
+        </attvalues>
+      </node>
+      <node id="U2" label="U2">
+        <attvalues>
+          <attvalue for="0" value="39788" />
+        </attvalues>
+      </node>
+      <node id="Led_Zeppelin" label="Led_Zeppelin">
+        <attvalues>
+          <attvalue for="0" value="19244" />
+        </attvalues>
+      </node>
+      <node id="David_Bowie" label="David_Bowie">
+        <attvalues>
+          <attvalue for="0" value="39436" />
+        </attvalues>
+      </node>
+      <node id="Queen_(band)" label="Queen_(band)">
+        <attvalues>
+          <attvalue for="0" value="39557" />
+        </attvalues>
+      </node>
+      <node id="Nirvana_(band)" label="Nirvana_(band)">
+        <attvalues>
+          <attvalue for="0" value="13690" />
+        </attvalues>
+      </node>
+      <node id="Pearl_Jam" label="Pearl_Jam">
+        <attvalues>
+          <attvalue for="0" value="20098" />
+        </attvalues>
+      </node>
+      <node id="Pink_Floyd" label="Pink_Floyd">
+        <attvalues>
+          <attvalue for="0" value="29601" />
+        </attvalues>
+      </node>
+      <node id="Metallica" label="Metallica">
+        <attvalues>
+          <attvalue for="0" value="25994" />
+        </attvalues>
+      </node>
+      <node id="Jimi_Hendrix" label="Jimi_Hendrix">
+        <attvalues>
+          <attvalue for="0" value="30900" />
+        </attvalues>
+      </node>
+      <node id="Radiohead" label="Radiohead">
+        <attvalues>
+          <attvalue for="0" value="26334" />
+        </attvalues>
+      </node>
+      <node id="Bruce_Springsteen" label="Bruce_Springsteen">
+        <attvalues>
+          <attvalue for="0" value="26024" />
+        </attvalues>
+      </node>
+      <node id="The_Doors" label="The_Doors">
+        <attvalues>
+          <attvalue for="0" value="14574" />
+        </attvalues>
+      </node>
+      <node id="Nick_Drake" label="Nick_Drake">
+        <attvalues>
+          <attvalue for="0" value="11096" />
+        </attvalues>
+      </node>
+      <node id="Fleetwood_Mac" label="Fleetwood_Mac">
+        <attvalues>
+          <attvalue for="0" value="17459" />
+        </attvalues>
+      </node>
+      <node id="Sparks_(band)" label="Sparks_(band)">
+        <attvalues>
+          <attvalue for="0" value="14575" />
+        </attvalues>
+      </node>
+      <node id="The_Shaggs" label="The_Shaggs">
+        <attvalues>
+          <attvalue for="0" value="8771" />
+        </attvalues>
+      </node>
+      <node id="Daniel_Johnston" label="Daniel_Johnston">
+        <attvalues>
+          <attvalue for="0" value="5120" />
+        </attvalues>
+      </node>
+      <node id="Captain_Beefheart" label="Captain_Beefheart">
+        <attvalues>
+          <attvalue for="0" value="18195" />
+        </attvalues>
+      </node>
+      <node id="William_Basinski" label="William_Basinski">
+        <attvalues>
+          <attvalue for="0" value="1121" />
+        </attvalues>
+      </node>
+      <node id="Judee_Sill" label="Judee_Sill">
+        <attvalues>
+          <attvalue for="0" value="4871" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="The_Beatles" target="The_Rolling_Stones" id="0" />
+      <edge source="The_Beatles" target="Bob_Dylan" id="1" />
+      <edge source="The_Beatles" target="Elvis_Presley" id="2" />
+      <edge source="The_Beatles" target="The_Who" id="3" />
+      <edge source="The_Rolling_Stones" target="The_Beatles" id="4" />
+      <edge source="The_Rolling_Stones" target="The_Who" id="5" />
+      <edge source="The_Rolling_Stones" target="David_Bowie" id="6" />
+      <edge source="The_Rolling_Stones" target="Bruce_Springsteen" id="7" />
+      <edge source="The_Rolling_Stones" target="Bob_Dylan" id="8" />
+      <edge source="The_Rolling_Stones" target="Led_Zeppelin" id="9" />
+      <edge source="The_Rolling_Stones" target="Elvis_Presley" id="10" />
+      <edge source="Bob_Dylan" target="Elvis_Presley" id="11" />
+      <edge source="Bob_Dylan" target="The_Beatles" id="12" />
+      <edge source="Bob_Dylan" target="Bruce_Springsteen" id="13" />
+      <edge source="Bob_Dylan" target="Jimi_Hendrix" id="14" />
+      <edge source="Bob_Dylan" target="Prince_(musician)" id="15" />
+      <edge source="Bob_Dylan" target="David_Bowie" id="16" />
+      <edge source="Elvis_Presley" target="Bob_Dylan" id="17" />
+      <edge source="Elvis_Presley" target="Madonna" id="18" />
+      <edge source="The_Who" target="The_Rolling_Stones" id="19" />
+      <edge source="The_Who" target="The_Doors" id="20" />
+      <edge source="The_Who" target="U2" id="21" />
+      <edge source="The_Who" target="David_Bowie" id="22" />
+      <edge source="The_Who" target="Pink_Floyd" id="23" />
+      <edge source="The_Who" target="Bob_Dylan" id="24" />
+      <edge source="The_Who" target="Jimi_Hendrix" id="25" />
+      <edge source="The_Who" target="The_Beatles" id="26" />
+      <edge source="The_Who" target="Pearl_Jam" id="27" />
+      <edge source="The_Who" target="Queen_(band)" id="28" />
+      <edge source="Madonna" target="Prince_(musician)" id="29" />
+      <edge source="Madonna" target="The_Beatles" id="30" />
+      <edge source="Madonna" target="Elvis_Presley" id="31" />
+      <edge source="Madonna" target="U2" id="32" />
+      <edge source="Madonna" target="The_Rolling_Stones" id="33" />
+      <edge source="Madonna" target="Led_Zeppelin" id="34" />
+      <edge source="Madonna" target="David_Bowie" id="35" />
+      <edge source="Madonna" target="Bob_Dylan" id="36" />
+      <edge source="Prince_(musician)" target="The_Rolling_Stones" id="37" />
+      <edge source="Prince_(musician)" target="Madonna" id="38" />
+      <edge source="Prince_(musician)" target="David_Bowie" id="39" />
+      <edge source="Prince_(musician)" target="U2" id="40" />
+      <edge source="Prince_(musician)" target="Jimi_Hendrix" id="41" />
+      <edge source="Prince_(musician)" target="The_Beatles" id="42" />
+      <edge source="Prince_(musician)" target="Elvis_Presley" id="43" />
+      <edge source="Prince_(musician)" target="Radiohead" id="44" />
+      <edge source="U2" target="The_Who" id="45" />
+      <edge source="U2" target="Led_Zeppelin" id="46" />
+      <edge source="U2" target="Bob_Dylan" id="47" />
+      <edge source="U2" target="The_Rolling_Stones" id="48" />
+      <edge source="U2" target="Bruce_Springsteen" id="49" />
+      <edge source="U2" target="David_Bowie" id="50" />
+      <edge source="U2" target="The_Beatles" id="51" />
+      <edge source="U2" target="Elvis_Presley" id="52" />
+      <edge source="Led_Zeppelin" target="The_Beatles" id="53" />
+      <edge source="Led_Zeppelin" target="The_Who" id="54" />
+      <edge source="Led_Zeppelin" target="The_Rolling_Stones" id="55" />
+      <edge source="Led_Zeppelin" target="Queen_(band)" id="56" />
+      <edge source="Led_Zeppelin" target="Nirvana_(band)" id="57" />
+      <edge source="Led_Zeppelin" target="Pearl_Jam" id="58" />
+      <edge source="Led_Zeppelin" target="Madonna" id="59" />
+      <edge source="David_Bowie" target="Queen_(band)" id="60" />
+      <edge source="David_Bowie" target="Elvis_Presley" id="61" />
+      <edge source="David_Bowie" target="The_Beatles" id="62" />
+      <edge source="David_Bowie" target="The_Who" id="63" />
+      <edge source="David_Bowie" target="Prince_(musician)" id="64" />
+      <edge source="David_Bowie" target="Madonna" id="65" />
+      <edge source="David_Bowie" target="U2" id="66" />
+      <edge source="Queen_(band)" target="David_Bowie" id="67" />
+      <edge source="Queen_(band)" target="Led_Zeppelin" id="68" />
+      <edge source="Queen_(band)" target="Pink_Floyd" id="69" />
+      <edge source="Queen_(band)" target="Elvis_Presley" id="70" />
+      <edge source="Queen_(band)" target="Metallica" id="71" />
+      <edge source="Queen_(band)" target="The_Beatles" id="72" />
+      <edge source="Queen_(band)" target="The_Who" id="73" />
+      <edge source="Queen_(band)" target="Jimi_Hendrix" id="74" />
+      <edge source="Queen_(band)" target="Nirvana_(band)" id="75" />
+      <edge source="Queen_(band)" target="Radiohead" id="76" />
+      <edge source="Nirvana_(band)" target="David_Bowie" id="77" />
+      <edge source="Nirvana_(band)" target="Led_Zeppelin" id="78" />
+      <edge source="Pearl_Jam" target="Nirvana_(band)" id="79" />
+      <edge source="Pearl_Jam" target="Led_Zeppelin" id="80" />
+      <edge source="Pearl_Jam" target="The_Who" id="81" />
+      <edge source="Pearl_Jam" target="The_Rolling_Stones" id="82" />
+      <edge source="Pearl_Jam" target="The_Beatles" id="83" />
+      <edge source="Pearl_Jam" target="Bruce_Springsteen" id="84" />
+      <edge source="Pearl_Jam" target="Pink_Floyd" id="85" />
+      <edge source="Pearl_Jam" target="Jimi_Hendrix" id="86" />
+      <edge source="Pink_Floyd" target="Jimi_Hendrix" id="87" />
+      <edge source="Pink_Floyd" target="The_Who" id="88" />
+      <edge source="Pink_Floyd" target="David_Bowie" id="89" />
+      <edge source="Pink_Floyd" target="U2" id="90" />
+      <edge source="Pink_Floyd" target="Queen_(band)" id="91" />
+      <edge source="Pink_Floyd" target="Radiohead" id="92" />
+      <edge source="Pink_Floyd" target="The_Beatles" id="93" />
+      <edge source="Metallica" target="Queen_(band)" id="94" />
+      <edge source="Metallica" target="The_Rolling_Stones" id="95" />
+      <edge source="Metallica" target="Pink_Floyd" id="96" />
+      <edge source="Metallica" target="Led_Zeppelin" id="97" />
+      <edge source="Metallica" target="The_Beatles" id="98" />
+      <edge source="Jimi_Hendrix" target="Elvis_Presley" id="99" />
+      <edge source="Jimi_Hendrix" target="The_Rolling_Stones" id="100" />
+      <edge source="Jimi_Hendrix" target="The_Who" id="101" />
+      <edge source="Jimi_Hendrix" target="Bob_Dylan" id="102" />
+      <edge source="Jimi_Hendrix" target="Prince_(musician)" id="103" />
+      <edge source="Jimi_Hendrix" target="Nirvana_(band)" id="104" />
+      <edge source="Jimi_Hendrix" target="Pearl_Jam" id="105" />
+      <edge source="Jimi_Hendrix" target="Metallica" id="106" />
+      <edge source="Radiohead" target="Nirvana_(band)" id="107" />
+      <edge source="Radiohead" target="The_Beatles" id="108" />
+      <edge source="Radiohead" target="Pink_Floyd" id="109" />
+      <edge source="Radiohead" target="Nick_Drake" id="110" />
+      <edge source="Radiohead" target="Queen_(band)" id="111" />
+      <edge source="Radiohead" target="Bob_Dylan" id="112" />
+      <edge source="Radiohead" target="U2" id="113" />
+      <edge source="Radiohead" target="David_Bowie" id="114" />
+      <edge source="Bruce_Springsteen" target="Elvis_Presley" id="115" />
+      <edge source="Bruce_Springsteen" target="The_Beatles" id="116" />
+      <edge source="Bruce_Springsteen" target="Bob_Dylan" id="117" />
+      <edge source="Bruce_Springsteen" target="Pearl_Jam" id="118" />
+      <edge source="Bruce_Springsteen" target="Madonna" id="119" />
+      <edge source="Bruce_Springsteen" target="The_Rolling_Stones" id="120" />
+      <edge source="The_Doors" target="The_Rolling_Stones" id="121" />
+      <edge source="The_Doors" target="The_Who" id="122" />
+      <edge source="The_Doors" target="Elvis_Presley" id="123" />
+      <edge source="The_Doors" target="Pearl_Jam" id="124" />
+      <edge source="Nick_Drake" target="Bob_Dylan" id="125" />
+      <edge source="Nick_Drake" target="David_Bowie" id="126" />
+      <edge source="Nick_Drake" target="Radiohead" id="127" />
+      <edge source="Fleetwood_Mac" target="The_Beatles" id="128" />
+      <edge source="Fleetwood_Mac" target="Jimi_Hendrix" id="129" />
+      <edge source="Fleetwood_Mac" target="The_Rolling_Stones" id="130" />
+      <edge source="Sparks_(band)" target="The_Doors" id="131" />
+      <edge source="Sparks_(band)" target="The_Who" id="132" />
+      <edge source="Sparks_(band)" target="Pink_Floyd" id="133" />
+      <edge source="Sparks_(band)" target="Elvis_Presley" id="134" />
+      <edge source="Sparks_(band)" target="The_Beatles" id="135" />
+      <edge source="The_Shaggs" target="The_Beatles" id="136" />
+      <edge source="The_Shaggs" target="Bob_Dylan" id="137" />
+      <edge source="The_Shaggs" target="Nirvana_(band)" id="138" />
+      <edge source="The_Shaggs" target="Daniel_Johnston" id="139" />
+      <edge source="Daniel_Johnston" target="Nirvana_(band)" id="140" />
+      <edge source="Daniel_Johnston" target="Metallica" id="141" />
+      <edge source="Captain_Beefheart" target="The_Beatles" id="142" />
+      <edge source="Captain_Beefheart" target="The_Who" id="143" />
+      <edge source="Captain_Beefheart" target="David_Bowie" id="144" />
+      <edge source="Captain_Beefheart" target="Nirvana_(band)" id="145" />
+      <edge source="William_Basinski" target="David_Bowie" id="146" />
+      <edge source="Judee_Sill" target="Nick_Drake" id="147" />
+    </edges>
+  </graph>
+</gexf>
